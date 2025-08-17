@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+celery
+redis
+ocrmypdf
+pillow
+python-multipart
+PyMuPDF
+pdf2image
